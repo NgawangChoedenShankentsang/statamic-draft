@@ -1,0 +1,22 @@
+title: Main Navigation
+collections:
+  - pages
+tree:
+  -
+    id: entry::home
+    title: Überblick
+  -
+    id: entry::vorwort
+    title: Vorwort
+  -
+    id: entry::blutspende-srk
+    title: 'Blutspende SRK'
+  -
+    id: entry::finanzen
+    title: Finanzen
+  -
+    id: entry::blutspende
+    title: Blutspende
+  -
+    id: entry::blutstammzellen
+    title: Blutstammzellen

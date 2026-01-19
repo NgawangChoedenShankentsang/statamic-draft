@@ -1,0 +1,49 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: site_logo
+            field:
+              mode: list
+              container: assets
+              restrict: false
+              allow_uploads: true
+              show_filename: true
+              show_set_alt: true
+              type: assets
+              display: 'Site Logo'
+              max_files: 1
+          -
+            handle: footer_text
+            field:
+              input_type: text
+              antlers: false
+              type: markdown
+              display: 'Footer Text'
+          -
+            handle: social_links
+            field:
+              collapse: false
+              sets:
+                social_link:
+                  display: 'Social Link'
+                  fields:
+                    -
+                      handle: icon
+                      field:
+                        mode: list
+                        container: assets
+                        max_files: 1
+                        type: assets
+                        display: Icon
+                    -
+                      handle: url
+                      field:
+                        input_type: url
+                        type: text
+                        display: URL
+              type: replicator
+              display: 'Social Links'

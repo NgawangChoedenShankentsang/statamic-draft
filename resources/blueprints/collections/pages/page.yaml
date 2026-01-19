@@ -1,0 +1,163 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        display: 'Hero Section'
+        fields:
+          -
+            handle: hero_title
+            field:
+              input_type: text
+              type: text
+              display: 'Hero Title'
+          -
+            handle: hero_quote
+            field:
+              type: textarea
+              display: 'Hero Quote'
+          -
+            handle: hero_name
+            field:
+              type: text
+              display: 'Hero Name/Title'
+          -
+            handle: hero_image
+            field:
+              mode: list
+              container: assets
+              max_files: 1
+              type: assets
+              display: 'Hero Background Image'
+      -
+        display: 'Aktuelles Jahr'
+        fields:
+          -
+            handle: intro_text
+            field:
+              type: markdown
+              display: 'Intro Text'
+          -
+            handle: stats
+            field:
+              collapse: false
+              sets:
+                stat:
+                  display: Statistic
+                  fields:
+                    -
+                      handle: number
+                      field:
+                        type: text
+                        display: Number
+                    -
+                      handle: subtitle
+                      field:
+                        type: text
+                        display: Subtitle
+                    -
+                      handle: description
+                      field:
+                        type: text
+                        display: 'Description / Percentage'
+              type: replicator
+              display: Statistics
+      -
+        display: Einordnung
+        fields:
+          -
+            handle: einordnung_title
+            field:
+              type: text
+              display: Title
+          -
+            handle: einordnung_text
+            field:
+              type: markdown
+              display: Text
+      -
+        display: Leadership
+        fields:
+          -
+            handle: leadership_quote
+            field:
+              type: textarea
+              display: Quote
+          -
+            handle: leadership_image
+            field:
+              mode: list
+              container: assets
+              max_files: 1
+              type: assets
+              display: Image
+          -
+            handle: leadership_names
+            field:
+              type: markdown
+              display: 'Names & Description'
+          -
+            handle: read_more_link
+            field:
+              type: link
+              display: 'Read More Link'
+          -
+            handle: read_more_label
+            field:
+              type: text
+              display: 'Read More Label'
+      -
+        display: 'Icon Navigation'
+        fields:
+          -
+            handle: icon_nav_title
+            field:
+              type: text
+              display: Title
+          -
+            handle: icon_links
+            field:
+              collapse: false
+              sets:
+                icon_link:
+                  display: Link
+                  fields:
+                    -
+                      handle: icon
+                      field:
+                        mode: list
+                        container: assets
+                        max_files: 1
+                        type: assets
+                        display: Icon
+                    -
+                      handle: title
+                      field:
+                        type: text
+                        display: Title
+                    -
+                      handle: url
+                      field:
+                        type: link
+                        display: URL
+              type: replicator
+              display: Icons
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+          -
+            handle: parent
+            field:
+              type: entries
+              collections:
+                - pages
+              max_items: 1
+              listable: false
+              display: Parent
